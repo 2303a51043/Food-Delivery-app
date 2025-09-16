@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Delivery App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Food Delivery System</h1>
+  <label for="delivery">Choose Delivery Type:</label>
+  <select id="delivery">
+    <option value="standard">Standard</option>
+    <option value="express">Express</option>
+    <option value="free">Free</option>
+  </select>
+  <br><br>
+  <button onclick="placeOrder()">Place Order</button>
+  <button onclick="cancelOrder()">Cancel Order</button>
+  <button onclick="trackOrder()">Track Order</button>
+  <pre id="console"></pre>
+  <script src="app.js"></script>
+</body>
+</html>
